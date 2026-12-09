@@ -1,8 +1,8 @@
 from escape_puzzle import EscapePuzzle
 
 class CodeVault(EscapePuzzle):
-    def __init__(self, code):
-        super().__init__("Final Security Lock", "5152")
+    def __init__(self, code="5152"):
+        super().__init__("Final Security Lock", code)
 
     def display_puzzle(self):
         print("===== FINAL SECURITY LOCK =====")
