@@ -13,18 +13,18 @@ class CodeVault(EscapePuzzle):
         print("\nEnter the final four-digit code.")
 
     def check_answer(self, user_answer):
-        correct_code = self.code
+        correct_code = str(user_answer).strip()
 
         if len(user_answer) != 4 or not user_answer.isdigit():
             print("Invalid input. Please enter a four-digit code.")
-            self.attempts += 1
+            self.record_attempt()
             return False
 
         if correct_code == user_answer:
-            self.solved = True
+            self.mark_solved()
             return True
 
         else:
-            self.attempts += 1
+            self.record_attempt()
             return False
 

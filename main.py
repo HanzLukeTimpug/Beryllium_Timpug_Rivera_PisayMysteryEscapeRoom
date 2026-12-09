@@ -1,5 +1,5 @@
 # STEP 14
-from game_system import get_current_puzzle, view_progress, view_attempts, solve_current_puzzle
+from game_system import get_current_puzzle, run_puzzle, view_progress, view_attempts, solve_current_puzzle
 
 def main():
     while True:
@@ -11,9 +11,11 @@ def main():
         choice = input("Enter your choice: ")
 
         if choice == "1":
-            solve_current_puzzle()
-        elif choice == "2":
             view_progress()
+        elif choice == "2":
+            solve_current_puzzle()
+            if get_current_puzzle() is None:
+                print("\nYou unlocked every room and escaped! Thanks for playing!")
         elif choice == "3":
             view_attempts()
         elif choice == "4":
