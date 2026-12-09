@@ -17,6 +17,7 @@ This project is a text-based Python escape room simulation built using Object-Or
 1. Clone the repository:
    
    git clone - https://github.com/HanzLukeTimpug/Beryllium_Timpug_Rivera_PisayMysteryEscapeRoom.git
+ 
    cd - C:\Users\Hanz Timpug\Documents\Beryllium_Timpug_Rivera_PisayMysteryEscapeRoom
    
 2. Run the main program:
